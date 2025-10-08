@@ -1,0 +1,18 @@
+print("-------Calculadora--------")
+n1 = float(input("Informe um número: "))
+n2 = float(input("Informe um número: "))
+
+resultado = n1 + n2
+print("A soma é: ", resultado)
+
+resultado = n1 * n2
+print("A multiplicação é: ", resultado)
+
+resultado = n1 - n2
+print("A subtração é: ", resultado)
+
+if(n2 == 0):
+    print("Não pode dividir por zero")
+else:
+    resultado = n1 / n2
+    print("A divisão é: ", resultado)
